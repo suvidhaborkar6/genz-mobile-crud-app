@@ -1,0 +1,44 @@
+{
+  "mobiles": [
+    {
+      "brand": "iphone",
+      "model": "17 pro",
+      "price": 45000,
+      "storage": 512,
+      "color": "Black",
+      "instock": true,
+      "imgageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.mobileana.com%2Fapple-iphone-17-pro%2F&psig=AOvVaw1f1OP2UpIWuRyWoVqNYVoE&ust=1763642725354000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCOjT8aaf_pADFQAAAAAdAAAAABAE",
+      "id": "1"
+    },
+    {
+      "brand": "Samsung",
+      "model": "Galaxy S25",
+      "price": 140000,
+      "storage": 256,
+      "color": "voilet",
+      "instock": true,
+      "imgageUrl": "https://m.media-amazon.com/images/I/41CDymsLqvL._SY300_SX300_QL70_FMwebp_.jpg",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "brand": "Vivo",
+      "model": "V50",
+      "price": 35000,
+      "storage": 256,
+      "color": "red",
+      "instock": true,
+      "imgageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nationalmobile.in%2Fproducts%2Fvivo-v50-5g-rose-red-8gb-ram-128gb-storage-au-chico-vivo-v50-rose-red-8gb-ram-128gb-storage-SKU-2390&psig=AOvVaw0fGdOKjg8u6DijgxtwpwuD&ust=1763645128591000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCMC85euo_pADFQAAAAAdAAAAABAL"
+    },
+    {
+      "id": "4",
+      "brand": "Redmi",
+      "model": "hopscotch",
+      "price": 35000,
+      "storage": 256,
+      "color": "violet",
+      "instock": true,
+      "imgageUrl": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nationalmobile.in%2Fproducts%2Fvivo-v50-5g-rose-red-8gb-ram-128gb-storage-au-chico-vivo-v50-rose-red-8gb-ram-128gb-storage-SKU-2390&psig=AOvVaw0fGdOKjg8u6DijgxtwpwuD&ust=1763645128591000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCMC85euo_pADFQAAAAAdAAAAABAL"
+    }
+  ]
+}
